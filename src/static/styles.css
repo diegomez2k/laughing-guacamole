@@ -16,12 +16,72 @@ body {
 }
 
 header {
+  position: relative;
   text-align: center;
   padding: 20px 0;
   margin-bottom: 30px;
   background-color: #1a237e;
   color: white;
   border-radius: 5px;
+}
+
+.auth-area {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-area #logout-btn {
+  font-size: 14px;
+  padding: 6px 10px;
+  background-color: #3949ab;
+}
+
+.icon-btn {
+  background-color: #3949ab;
+  font-size: 20px;
+  padding: 4px 10px;
+  line-height: 1.2;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  width: 90%;
+  max-width: 360px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-actions button[type="button"] {
+  background-color: #777;
+}
+
+.modal-actions button[type="button"]:hover {
+  background-color: #999;
 }
 
 header h1 {
